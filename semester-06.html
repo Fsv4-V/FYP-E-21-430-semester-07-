@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EE405 · Smart Wound pH Sensor · FYP Portfolio</title>
+  <meta name="description" content="Final Year Project portfolio for a smart diabetic wound monitoring patch using a flexible PANI pH sensor, temperature sensing, moisture sensing, BLE and low-cost embedded electronics." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="semester-07/semester.css" />
+</head>
+<body>
+  <div id="progress-bar" aria-hidden="true"></div>
+
+  <nav id="navbar" class="navbar">
+    <a class="brand" href="#overview" aria-label="Go to overview">
+      <span class="brand-dot"></span>
+      <span>Wound pH Sensor · EE405</span>
+    </a>
+    <button id="hamburger" class="hamburger" aria-label="Open navigation">☰</button>
+    <div class="nav-links">
+      <a href="#overview">Overview</a>
+      <a href="#problem">Problem</a>
+      <a href="#timeline-section">Weekly Progress</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#sensor">Sensor</a>
+      <a href="#resources">Resources</a>
+      <a href="#datasheets">Datasheets</a>
+      <a href="#references">References</a>
+      <a href="#contact" class="nav-contact">Contact</a>
+    </div>
+  </nav>
+  <div style="background:#f0fdfb;border-bottom:1px solid #c9e9e5">
+    <div class="container" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-top:12px;padding-bottom:12px">
+      <strong style="color:#0f766e">EE405 Portfolio · Semester 06</strong>
+      <a class="btn small" href="semester-07/">View EE406 Portfolio · Semester 07 →</a>
+    </div>
+  </div>
+
+  <header class="hero" id="overview">
+    <div class="hero-bg"></div>
+    <div class="container hero-grid">
+      <div id="hero-text" class="hero-text"></div>
+      <aside id="hero-panel" class="hero-panel reveal"></aside>
+    </div>
+  </header>
+
+  <main>
+    <section class="section soft" id="abstract">
+      <div class="container two-col">
+        <div>
+          <span class="section-kicker">Project Abstract</span>
+          <h2>Project Overview</h2>
+        </div>
+        <div id="abstract-content" class="large-copy"></div>
+      </div>
+    </section>
+
+    <section class="section" id="problem">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Clinical Motivation</span>
+          <h2>The Problem We Are Solving</h2>
+          <p>Chronic diabetic wounds need affordable continuous monitoring, especially where frequent clinical assessment is difficult.</p>
+        </div>
+        <div id="problem-cards" class="grid cards-4"></div>
+        <div class="table-card mt">
+          <div class="table-title">
+            <span class="section-kicker">Clinical Wound pH Reference</span>
+            <h3>pH ranges used for decision making</h3>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Wound State</th><th>pH Range</th><th>Clinical Interpretation</th></tr></thead>
+              <tbody id="ph-table-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft" id="research-gap">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Literature Review</span>
+          <h2>Research Gap</h2>
+          <p>Key papers were compared to identify state-of-the-art limitations and define this project's contribution.</p>
+        </div>
+        <div id="paper-cards" class="grid cards-3"></div>
+        <div id="gap-box" class="gap-box reveal"></div>
+      </div>
+    </section>
+
+    <section class="section" id="solution">
+      <div class="container two-col align-start">
+        <div>
+          <span class="section-kicker">Proposed Solution</span>
+          <h2>The Proposed System</h2>
+          <p class="large-copy">A coin-sized, hand-fabricated flexible wound patch with wireless sensing and low-cost electronics.</p>
+        </div>
+        <ul id="sol-list" class="feature-list"></ul>
+      </div>
+    </section>
+
+    <section class="section soft" id="objectives">
+      <div class="container two-col align-start">
+        <div>
+          <span class="section-kicker">Project Objectives</span>
+          <h2>What This Project Aims to Achieve</h2>
+        </div>
+        <ol id="objectives-list" class="objectives-list"></ol>
+      </div>
+    </section>
+
+    <section class="section" id="timeline-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">EE405 · Semester 06</span>
+          <h2>Weekly Progress Timeline</h2>
+          <p>Each week contains project decisions, evidence folders, research figures, and implementation progress.</p>
+        </div>
+        <div id="semester-06"></div>
+        <div id="phase-filters" class="phase-filters"></div>
+        <div id="timeline" class="timeline"></div>
+      </div>
+    </section>
+
+    <section class="section soft" id="architecture">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Technical Design</span>
+          <h2>System Architecture</h2>
+          <p>The six-layer signal chain from wound contact to wireless output.</p>
+        </div>
+        <div id="arch-diagram" class="arch-diagram"></div>
+      </div>
+    </section>
+
+    <section class="section" id="sensor">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Transducer Design</span>
+          <h2>Sensor Technology</h2>
+          <p>Four sensing modalities on one flexible patch: pH, temperature, moisture and embedded readout.</p>
+        </div>
+        <div id="sensor-grid" class="grid cards-4"></div>
+      </div>
+    </section>
+
+    <section class="section soft" id="resources">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Evidence Library</span>
+          <h2>Resource Library</h2>
+          <p>All project files catalogued and filterable by type.</p>
+        </div>
+        <div id="res-filters" class="res-filters"></div>
+        <div id="res-grid" class="grid cards-3"></div>
+      </div>
+    </section>
+
+    <section class="section" id="file-categories">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Resource Classification</span>
+          <h2>File Categories & Their Role</h2>
+        </div>
+        <div id="cat-grid" class="grid cards-4"></div>
+      </div>
+    </section>
+
+    <section class="section soft" id="file-index">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Complete File Index</span>
+          <h2>File Analysis Table</h2>
+          <p>Every uploaded file with its type, week, content, importance, and section use.</p>
+        </div>
+        <div class="table-card">
+          <div class="table-wrap wide-table">
+            <table>
+              <thead><tr><th>File Name</th><th>Week</th><th>Type</th><th>Main Content</th><th>Importance</th><th>Section</th></tr></thead>
+              <tbody id="file-table-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="datasheets">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Component References</span>
+          <h2>Component Datasheets</h2>
+          <p>Datasheets for every selected component are listed below.</p>
+        </div>
+        <div id="datasheets-grid" class="grid cards-3"></div>
+      </div>
+    </section>
+
+    <section class="section soft" id="documents">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Word / PDF Documents</span>
+          <h2>Document Library</h2>
+          <p>Technical references, literature reviews, methodology and requirement documents produced during the project.</p>
+        </div>
+        <div id="documents-grid" class="grid cards-3"></div>
+      </div>
+    </section>
+
+    <section class="section" id="references">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Video & External References</span>
+          <h2>Reference Videos & Publications</h2>
+          <p>Key references, benchmark papers and visual research figures.</p>
+        </div>
+        <h3 class="subhead">Reference Videos</h3>
+        <div id="videos-grid" class="grid cards-2"></div>
+        <h3 class="subhead">Foundational Publications & Figures</h3>
+        <div id="publications-grid" class="grid cards-3"></div>
+      </div>
+    </section>
+
+    <section class="section soft" id="similar">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Market Positioning</span>
+          <h2>Similar Products & Differentiation</h2>
+        </div>
+        <div id="similar-products" class="grid cards-3"></div>
+      </div>
+    </section>
+
+    <section class="section" id="testing">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Validation Strategy</span>
+          <h2>Testing & Validation Plan</h2>
+        </div>
+        <div id="testing-grid" class="grid cards-3"></div>
+      </div>
+    </section>
+
+    <section class="section soft" id="budget">
+      <div class="container two-col align-start">
+        <div id="budget-header" class="budget-header"></div>
+        <div id="budget-rows" class="budget-rows"></div>
+      </div>
+    </section>
+
+    <section class="section" id="future">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Research Directions</span>
+          <h2>Future Work</h2>
+        </div>
+        <div id="future-list" class="future-list"></div>
+      </div>
+    </section>
+
+    <section class="section soft" id="profile">
+      <div class="container two-col align-start">
+        <div>
+          <span class="section-kicker">About the Researcher</span>
+          <h2>Research Profile</h2>
+          <div id="profile-summary" class="large-copy"></div>
+        </div>
+        <div id="profile-qualities" class="quality-grid"></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div id="contact-inner" class="contact-card"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>Smart Diabetic Wound pH Sensor · Final Year Project Portfolio</p>
+      <p>Built with HTML / CSS / JS · Hosted on GitHub Pages</p>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button class="lb-close" aria-label="Close image preview">✕</button>
+    <img id="lightbox-img" alt="Expanded preview" />
+  </div>
+
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="data.js"></script>
+  <script src="week-updates.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
