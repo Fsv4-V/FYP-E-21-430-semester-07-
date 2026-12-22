@@ -1,0 +1,116 @@
+/* Semester 07 additions. Scoped so the existing portfolio remains unchanged. */
+.s7-semester-nav,.s7-actions {display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.s7-semester-nav {margin:0 0 32px}
+.s7-home,.s7-archive-heading,#breakdown,#evidence {scroll-margin-top:100px}
+.s7-home {margin-bottom:54px}
+.s7-section-head {margin-bottom:24px}
+.s7-overview-card {display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+.s7-overview-card .btn {margin-top:auto;max-width:100%;text-align:center}
+.s7-overview-card h3 {margin:0 0 8px}
+.s7-overview-card p {margin-top:0}
+.s7-thumbnail {display:block;width:100%;height:162px;border-radius:13px;border:1px solid #d9e8f0;background:#f8fbfd;overflow:hidden;margin-bottom:18px}
+.s7-thumbnail img {width:100%;height:100%;object-fit:contain;display:block}
+.s7-meta {font-size:.82rem;font-weight:700;color:var(--muted);margin:0 0 18px}
+.s7-archive-heading {margin-top:38px;margin-bottom:18px;border-top:1px solid var(--border);padding-top:30px}
+.s7-archive-heading h2 {margin:7px 0}
+.s7-page .s7-navbar {flex-wrap:wrap;gap:12px}
+.s7-nav a {font-weight:800;font-size:.9rem;padding:8px 11px;border-radius:12px;color:#123047}
+.s7-nav a.active,.s7-nav a:hover {background:linear-gradient(135deg,#0ea5a2,#0ea5e9);color:#fff}
+.s7-header {padding:54px 0 45px;background:linear-gradient(135deg,#fff,#eef9fc 54%,#e8f5ff)}
+.s7-breadcrumb {font-size:.88rem;color:var(--muted);margin-bottom:23px}
+.s7-breadcrumb a {font-weight:700;color:#0f766e}
+.s7-header h1 {font-family:var(--serif);line-height:1.06;letter-spacing:-.035em;font-size:clamp(2.2rem,5vw,4rem);max-width:1020px;margin:14px 0 16px}
+.s7-header .lead {max-width:900px;margin:0 0 22px}
+.s7-main {padding:40px 0 60px!important}
+.s7-main>.container {max-width:1050px}
+.s7-content {margin:34px 0 42px}
+.s7-content h2,.s7-page .week-media-panel h2 {font-family:var(--serif);font-size:clamp(1.55rem,3vw,2.15rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 15px}
+.s7-content p,.s7-content li {font-size:1rem;line-height:1.78}
+.s7-content .table-card,.s7-content .grid {margin:21px 0}
+.s7-content table {min-width:460px}
+.s7-content .card h3 {line-height:1.3;margin:8px 0 12px}
+.s7-course,.s7-docs .card {display:flex;flex-direction:column;align-items:flex-start}
+.s7-course .btn,.s7-docs .s7-actions {margin-top:auto}
+.s7-flow {display:flex;align-items:center;gap:10px;margin:22px 0}
+.s7-flow>div {flex:1;min-width:0;text-align:center;background:#fff;border:1px solid #b7dcd9;border-radius:16px;padding:18px 10px;box-shadow:var(--shadow-soft)}
+.s7-flow strong,.s7-flow span {display:block}
+.s7-flow>div span {color:var(--muted);font-size:.84rem;margin-top:6px}
+.s7-flow-arrow {color:#0f766e;font-size:1.5rem;flex-shrink:0}
+.s7-equation {background:#eaf9f8;border-left:4px solid #0ea5a2;border-radius:8px;padding:12px 16px;font-weight:700;color:#12444a;overflow-wrap:anywhere;margin:18px 0}
+.s7-page-navigation {display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:35px}
+.s7-page .week-image-gallery {justify-content:start!important}
+.s7-page .week-image-card img {height:200px!important;max-height:200px!important}
+.s7-page .week-media-top h2 {margin:3px 0 0}
+.s7-page a:focus-visible,.s7-page button:focus-visible,.s7-semester-nav a:focus-visible,.s7-overview-card a:focus-visible {outline:3px solid #0369a1;outline-offset:3px}
+#s7-preview {border:0;border-radius:18px;background:#fff;padding:18px;text-align:center;max-width:94vw;max-height:92vh;overflow:auto}
+#s7-preview::backdrop {background:rgba(3,10,18,.8)}
+#s7-preview img {display:block;max-width:86vw;max-height:72vh;object-fit:contain;margin:12px auto 0}
+#s7-preview p {max-width:780px;margin:10px auto 0;font-size:.9rem}
+.s7-close {display:block;margin-left:auto;border:1px solid #cbd5e1;border-radius:999px;background:#fff;padding:6px 12px;cursor:pointer}
+@media(max-width:700px) {
+ .s7-semester-nav {gap:8px}
+ .s7-header {padding:30px 0}
+ .s7-nav {width:100%;gap:3px}
+ .s7-nav a {padding:5px 8px;font-size:.8rem}
+ .s7-flow {flex-direction:column}
+ .s7-flow>div {width:100%}
+ .s7-flow-arrow {transform:rotate(90deg)}
+ .s7-page .week-image-gallery {grid-template-columns:1fr!important}
+ .s7-page .week-image-card {max-width:none!important}
+ .s7-home,.s7-archive-heading,#breakdown,#evidence {scroll-margin-top:145px}
+}
+
+/* Week 03, separately navigable material research pathways */
+#shellac-research,#activated-carbon-research{scroll-margin-top:110px}
+#activated-carbon-research .s7-actions{margin:20px 0}
+
+/* EE406 landing — original portfolio's light teal / blue design */
+.s7-landing #semester-07,.s7-landing #weekly-progress,.s7-landing #semester-06 {scroll-margin-top:102px}
+.s7-landing .hero {isolation:isolate;min-height:0!important;padding:clamp(48px,6vw,86px) 0 72px;}
+.s7-landing .hero-bg {z-index:0}
+.s7-landing .hero-bg::after {z-index:0;opacity:.65;pointer-events:none}
+.s7-landing .hero-grid {position:relative;z-index:1;grid-template-columns:minmax(0,1.24fr) minmax(320px,.76fr);gap:clamp(26px,4.2vw,56px)}
+.s7-landing .hero h1 {font-size:clamp(2.8rem,5.8vw,4.75rem);line-height:1.03;letter-spacing:-.045em;margin:15px 0 19px}
+.s7-landing .s7-course-line {display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:20px}
+.s7-landing .hero .lead {font-size:clamp(1.12rem,1.9vw,1.35rem);line-height:1.55;font-weight:600;margin:0 0 12px}
+.s7-landing .s7-project-intro {font-size:1rem;line-height:1.75;max-width:720px;color:#425466;margin:0 0 15px}
+.s7-landing .s7-institution {font-size:.92rem;line-height:1.6;margin:0}
+.s7-landing .hero-actions {margin-top:24px}
+.s7-landing .hero-actions .btn,.s7-landing .s7-main .btn:not(.ghost) {color:#04131f}
+.s7-landing .s7-project-panel {padding:clamp(20px,2.8vw,32px)}
+.s7-landing .s7-project-panel h3 {font-family:var(--serif);font-size:1.5rem;line-height:1.2;margin-bottom:18px}
+.s7-landing .s7-project-panel h4 {font-size:.96rem;margin-bottom:12px}
+.s7-landing .s7-project-panel .stat-grid {gap:10px}
+.s7-landing .s7-project-panel .stat-grid div {padding:15px 12px;min-width:0}
+.s7-landing .s7-project-panel .stat-grid strong {color:#087f93;font-size:clamp(1rem,1.7vw,1.38rem);line-height:1.15;margin-bottom:7px;overflow-wrap:anywhere}
+.s7-landing .s7-project-panel .stat-grid span {display:block;font-size:.82rem;line-height:1.45}
+.s7-landing .s7-panel-divider {height:1px;background:#dbe8ee;margin:21px 0 17px}
+.s7-landing .s7-project-panel p {font-size:.92rem;line-height:1.65;margin:0;color:#425466}
+.s7-landing .s7-main {padding:62px 0 65px!important}
+.s7-landing .s7-main>.container {max-width:var(--container)}
+.s7-landing .s7-section-head {margin-bottom:30px}
+.s7-landing .s7-overview-card {padding:20px}
+.s7-landing .s7-thumbnail {height:180px}
+.s7-landing .s7-overview-card p {line-height:1.7}
+.s7-landing .s7-previous-semester {margin-top:46px;border-top:1px solid #cddfe7;padding-top:23px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.s7-landing .s7-previous-semester strong {color:#123047;font-size:.98rem}
+.s7-landing .s7-previous-semester p {color:#526274;font-size:.88rem;margin:4px 0 0}
+@media(max-width:920px) {
+ .s7-landing .hero-grid {grid-template-columns:1fr}
+ .s7-landing .hero {padding:42px 0 48px}
+ .s7-landing .hero h1 {max-width:760px}
+ .s7-landing .s7-project-panel {max-width:700px}
+ .s7-landing .s7-project-panel .stat-grid strong {font-size:1.28rem}
+}
+@media(max-width:700px) {
+ .s7-landing .brand {font-size:.92rem}
+ .s7-landing .hero h1 {font-size:clamp(2.28rem,9vw,3.3rem)}
+ .s7-landing .hero-grid {gap:28px}
+ .s7-landing .s7-main {padding:38px 0 44px!important}
+ .s7-landing .s7-thumbnail {height:170px}
+ .s7-landing .s7-project-panel .stat-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+ .s7-landing #semester-07,.s7-landing #weekly-progress,.s7-landing #semester-06 {scroll-margin-top:136px}
+}
+@media(max-width:355px) {
+ .s7-landing .s7-project-panel .stat-grid {grid-template-columns:1fr}
+}
